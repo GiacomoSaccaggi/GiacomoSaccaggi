@@ -1,6 +1,6 @@
 # Hey, I'm Giacomo 👋
 
-**Certified rabbit-hole explorer • Terminal dweller • Data Scientist & AI/ML Engineer | Open Source Contributor**
+**Not all who wander are lost — mostly just exploring Middle-earth and GitHub • Data Scientist & AI/ML Engineer | Open Source Contributor**
 
 I don't really do "surface level." If something catches my curiosity — whether it's how probabilistic data structures count billions of items in a few kilobytes, how to run local AI agents without leaking my API keys, or why a query takes 400ms instead of 40ms — I'll probably disappear for a weekend, read the source code, and come back with a new library or a pull request.
 
@@ -33,6 +33,7 @@ I don't really do "surface level." If something catches my curiosity — whether
 * 🍷 **Wine Nerd:** Turns out you can deep-dive into fermentation, terroir, and WSET tasting notes with the exact same obsession as Rust lifetimes.
 * 🔌 **Hardware Tinkering:** Building custom smart-home sensors and IoT contraptions.
 * 🌱 **Weekend Farming:** Literally touching grass at the family farm.
+* ⚽ **FC Internazionale:** Lifelong Nerazzurri fan 🖤💙 — because nothing stress-tests your uptime and blood pressure quite like *Pazza Inter*.
 
 ### 📡 Ping Me
 
