@@ -21,18 +21,9 @@ I don't really do "surface level." If something catches my curiosity — whether
 *(One does not simply push to `main` on a Friday evening...)*
 
 <p align="center">
-  <a href="https://github.com/GiacomoSaccaggi">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=GiacomoSaccaggi&bg_color=0d1117&color=f59e0b&line=dc2626&point=fbbf24&area=true&area_color=7f1d1d&hide_border=true&radius=8&custom_title=Forged%20in%20the%20Fires%20of%20Mount%20Doom" alt="Forged in the Fires of Mount Doom" />
-  </a>
+  <img src="commit.gif" alt="Forged in the Fires of Mount Doom" width="100%" />
 </p>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=giacomosaccaggi&layout=compact&bg_color=0d1117&title_color=f59e0b&text_color=e2e8f0&hide_border=true" alt="Top Languages" />
-</div>
-
-<!-- 💡 Tip: Se vuoi anche l'animazione "Snake" o "Pac-Man" che mangia i quadratini verdi dei tuoi commit, puoi aggiungere una GitHub Action (es. Platane/snk) e incollare qui il relativo SVG! -->
 
 ---
 
